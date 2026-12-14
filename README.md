@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Mohammed Sadiq HR
 
-<!--
-**hrmdsadiq-rgb/hrmdsadiq-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring web developer building practical, AI-powered web applications. I enjoy turning real problems into clean, working products, from the backend logic to the user interface and deployment.
 
-Here are some ideas to get you started:
+Open to internships, full-time roles and freelance projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+
+### [Resume Analyzer](https://github.com/hrmdsadiq-rgb/resume-analyzer)
+This is my Recent Project.
+An AI-powered resume analysis tool that scores resumes for ATS (Applicant Tracking System) readiness, identifies skill gaps against a target role, and generates an ATS-friendly rewrite.
+
+- Transparent ATS scoring: keyword match, section quality and resume length
+- Semantic analysis and resume rewriting with the Google Gemini API
+- Supports PDF, DOCX and TXT uploads, processed temporarily and deleted after analysis
+- Built with Flask and deployed on Render
+
+[Live demo](https://resume-analyzer-7o0q.onrender.com) | [Source code](https://github.com/hrmdsadiq-rgb/resume-analyzer)
+
+## Technical Skills
+
+| Area | Tools |
+| --- | --- |
+| Languages | Python, JavaScript, HTML, CSS, Gen AI tools |
+| Backend | Flask, Gunicorn, REST-style APIs |
+| AI | Google Gemini API, claude, lovable AI, GPT, prompt design, structured JSON output |
+| Tools and Deployment | GitHub, Render |
+
+## Currently Working On
+
+- Adding rate limiting and stronger keyword matching to Resume Analyzer
+- Improving the interface and job recommendation features
+
+## Contact
+- LinkedIn: [https://www.linkedin.com/in/mohammedsadiqhr]
+- Email: [hrmdsadiq@gmail.com]
+
+- LinkedIn: [https://www.linkedin.com/in/mohammedsadiqhr]
+- Email: [hrmdsadiq@gmail.com]
