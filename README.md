@@ -35,5 +35,3 @@ An AI-powered resume analysis tool that scores resumes for ATS (Applicant Tracki
 - LinkedIn: [https://www.linkedin.com/in/mohammedsadiqhr]
 - Email: [hrmdsadiq@gmail.com]
 
-- LinkedIn: [https://www.linkedin.com/in/mohammedsadiqhr]
-- Email: [hrmdsadiq@gmail.com]
