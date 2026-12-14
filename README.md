@@ -17,6 +17,15 @@ An AI-powered resume analysis tool that scores resumes for ATS (Applicant Tracki
 
 [Live demo](https://resume-analyzer-7o0q.onrender.com) | [Source code](https://github.com/hrmdsadiq-rgb/resume-analyzer)
 
+### [VoiceCraft](https://github.com/hrmdsadiq-rgb/REPO-NAME)
+A free multilingual text-to-speech web app supporting 14+ languages, including Hindi, Urdu, Tamil and Bengali, with image and voice translation in the browser.
+
+- Natural, human-like speech generation from text
+- Translation from camera photos and from voice
+- Built with Lovable and deployed as a web app
+
+[Live demo](https://voicecraft17creations.lovable.app) | [Source code](https://github.com/hrmdsadiq-rgb/REPO-NAME)
+
 ## Technical Skills
 
 | Area | Tools |
