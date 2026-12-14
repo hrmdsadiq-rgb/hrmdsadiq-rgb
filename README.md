@@ -31,6 +31,7 @@ A free multilingual text-to-speech web app supporting 14+ languages, including H
 | Area | Tools |
 | --- | --- |
 | Languages | Python, JavaScript, HTML, CSS, Gen AI tools |
+| Frontend | React, Vite, TypeScript, Tailwind CSS |
 | Backend | Flask, Gunicorn, REST-style APIs |
 | AI | Google Gemini API, claude, lovable AI, GPT, prompt design, structured JSON output |
 | Tools and Deployment | GitHub, Render |
